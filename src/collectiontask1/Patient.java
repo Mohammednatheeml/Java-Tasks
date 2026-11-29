@@ -1,6 +1,6 @@
 package collectiontask1;
 
-class Patient {
+public class Patient {
     int patientId;
     String name;
     int age;
